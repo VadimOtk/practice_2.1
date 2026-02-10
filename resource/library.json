@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Мастер и Маргарита",
+    "author": "Булгаков",
+    "year": 1967,
+    "available": true
+  },
+  {
+    "id": 3,
+    "title": "Сила",
+    "author": "Серцевик",
+    "year": 3545,
+    "available": false
+  }
+]
